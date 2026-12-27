@@ -23,7 +23,7 @@ Python, LangChain, OpenAI, FAISS, Streamlit
 ## Setup
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/DtatrariAI/policy_assistant.git
 cd <repo-folder>
 python -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
